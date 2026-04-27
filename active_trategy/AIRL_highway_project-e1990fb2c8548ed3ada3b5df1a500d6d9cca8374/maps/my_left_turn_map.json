@@ -1,0 +1,532 @@
+{
+    "lanes": [
+        {
+            "id": "il0->o0",
+            "index": [
+                "il0",
+                "o0",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.5,
+            "line_types": [
+                "0",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                12.95,
+                0.33
+            ],
+            "end": [
+                12.95,
+                10.5
+            ]
+        },
+        {
+            "id": "il1->o1",
+            "index": [
+                "il1",
+                "o1",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "0",
+                "0"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                -1.63,
+                -17.2
+            ],
+            "end": [
+                -30.0,
+                -17.3
+            ]
+        },
+        {
+            "id": "il1a->o1",
+            "index": [
+                "il1a",
+                "o1",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "1",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                -1.63,
+                -20.3
+            ],
+            "end": [
+                -30.0,
+                -20.3
+            ]
+        },
+        {
+            "id": "il2->o2",
+            "index": [
+                "il2",
+                "o2",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 4.0,
+            "line_types": [
+                "0",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                14.81,
+                -31.58
+            ],
+            "end": [
+                14.81,
+                -42.45
+            ]
+        },
+        {
+            "id": "il3->o3",
+            "index": [
+                "il3",
+                "o3",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "2",
+                "1"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                31.14,
+                -14.9
+            ],
+            "end": [
+                51.14,
+                -14.9
+            ]
+        },
+        {
+            "id": "il3a->o3",
+            "index": [
+                "il3a",
+                "o3",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "0",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                31.14,
+                -11.9
+            ],
+            "end": [
+                51.14,
+                -11.9
+            ]
+        },
+        {
+            "id": "ir0->il1",
+            "index": [
+                "ir0",
+                "il1",
+                0
+            ],
+            "type": "CircularLane",
+            "width": 7.0,
+            "line_types": [
+                "0",
+                "0"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "center": [
+                -2.0,
+                0.0
+            ],
+            "radius": 18.5,
+            "start_angle": 360.0,
+            "end_angle": 270.0,
+            "clockwise": false
+        },
+        {
+            "id": "ir0->il3a",
+            "index": [
+                "ir0",
+                "il3a",
+                0
+            ],
+            "type": "CircularLane",
+            "width": 3.7,
+            "line_types": [
+                "0",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "center": [
+                29.9,
+                0.8
+            ],
+            "radius": 13.0,
+            "start_angle": 180.0,
+            "end_angle": 275.0,
+            "clockwise": true
+        },
+        {
+            "id": "ir1->il2",
+            "index": [
+                "ir1",
+                "il2",
+                0
+            ],
+            "type": "CircularLane",
+            "width": 5.0,
+            "line_types": [
+                "0",
+                "0"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "center": [
+                -0.95,
+                -30.19
+            ],
+            "radius": 15.9,
+            "start_angle": 95.0,
+            "end_angle": -5.0,
+            "clockwise": false
+        },
+        {
+            "id": "ir1a->il0",
+            "index": [
+                "ir1a",
+                "il0",
+                0
+            ],
+            "type": "CircularLane",
+            "width": 3.0,
+            "line_types": [
+                "0",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "center": [
+                -1.3,
+                2.7
+            ],
+            "radius": 14.1,
+            "start_angle": 265.0,
+            "end_angle": 350.0,
+            "clockwise": true
+        },
+        {
+            "id": "ir1a->il3a",
+            "index": [
+                "ir1a",
+                "il3a",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "0",
+                "0"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                -1.63,
+                -11.3
+            ],
+            "end": [
+                31.14,
+                -11.9
+            ]
+        },
+        {
+            "id": "ir2->il0",
+            "index": [
+                "ir2",
+                "il0",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.5,
+            "line_types": [
+                "0",
+                "0"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                11.0,
+                -32.28
+            ],
+            "end": [
+                12.95,
+                0.33
+            ]
+        },
+        {
+            "id": "ir2->il1a",
+            "index": [
+                "ir2",
+                "il1a",
+                0
+            ],
+            "type": "CircularLane",
+            "width": 3.5,
+            "line_types": [
+                "0",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "center": [
+                -0.55,
+                -31.55
+            ],
+            "radius": 11.671,
+            "start_angle": -5.0,
+            "end_angle": 95.0,
+            "clockwise": true
+        },
+        {
+            "id": "ir3->il1",
+            "index": [
+                "ir3",
+                "il1",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "0",
+                "0"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                31.14,
+                -17.9
+            ],
+            "end": [
+                -1.63,
+                -17.3
+            ]
+        },
+        {
+            "id": "ir3a->il1a",
+            "index": [
+                "ir3a",
+                "il1a",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "0",
+                "0"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                31.14,
+                -20.9
+            ],
+            "end": [
+                -1.63,
+                -20.3
+            ]
+        },
+        {
+            "id": "ir3a->il2",
+            "index": [
+                "ir3a",
+                "il2",
+                0
+            ],
+            "type": "CircularLane",
+            "width": 3.7,
+            "line_types": [
+                "0",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "center": [
+                29.65,
+                -35.5
+            ],
+            "radius": 15.0,
+            "start_angle": 85.0,
+            "end_angle": 170.0,
+            "clockwise": true
+        },
+        {
+            "id": "o0->ir0",
+            "index": [
+                "o0",
+                "ir0",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 4.0,
+            "line_types": [
+                "2",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                16.7,
+                10.33
+            ],
+            "end": [
+                16.7,
+                0.1
+            ]
+        },
+        {
+            "id": "o1->ir1",
+            "index": [
+                "o1",
+                "ir1",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "2",
+                "1"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                -30.0,
+                -14.3
+            ],
+            "end": [
+                -1.63,
+                -14.3
+            ]
+        },
+        {
+            "id": "o1a->ir1a",
+            "index": [
+                "o1a",
+                "ir1a",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "0",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                -30.0,
+                -11.3
+            ],
+            "end": [
+                -1.63,
+                -11.3
+            ]
+        },
+        {
+            "id": "o2->ir2",
+            "index": [
+                "o2",
+                "ir2",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.6,
+            "line_types": [
+                "0",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                11.0,
+                -42.28
+            ],
+            "end": [
+                11.0,
+                -32.1
+            ]
+        },
+        {
+            "id": "o3->ir3",
+            "index": [
+                "o3",
+                "ir3",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "0",
+                "0"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                51.14,
+                -17.9
+            ],
+            "end": [
+                31.14,
+                -17.9
+            ]
+        },
+        {
+            "id": "o3a->ir3a",
+            "index": [
+                "o3a",
+                "ir3a",
+                0
+            ],
+            "type": "StraightLane",
+            "width": 3.0,
+            "line_types": [
+                "1",
+                "2"
+            ],
+            "priority": 0,
+            "speed_limit": 30.0,
+            "start": [
+                51.14,
+                -20.9
+            ],
+            "end": [
+                31.14,
+                -20.9
+            ]
+        }
+    ]
+}

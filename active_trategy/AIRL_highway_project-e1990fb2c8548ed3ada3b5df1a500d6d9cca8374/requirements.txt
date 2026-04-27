@@ -1,0 +1,11 @@
+# requirements.txt
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+stable-baselines3[extra]>=2.0.0
+imitation>=0.3.0
+highway-env>=1.10.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+gym>=0.25.0
+tqdm>=4.65.0
